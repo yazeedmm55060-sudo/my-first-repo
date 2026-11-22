@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>يزيد · مشاريعي</title>
+<meta name="description" content="صفحة يزيد الشخصية: مشاريعي في البرمجة.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f6f7f9;
+    --surface: #ffffff;
+    --text: #14171c;
+    --muted: #5b6472;
+    --line: #e3e6eb;
+    --accent: #2f6fed;
+    --accent-soft: #e8efff;
+    --ok: #1f8a4c;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0f1216;
+      --surface: #171b21;
+      --text: #e9edf2;
+      --muted: #9aa4b2;
+      --line: #262c35;
+      --accent: #6c9cff;
+      --accent-soft: #1b2638;
+      --ok: #4cc283;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0f1216;
+    --surface: #171b21;
+    --text: #e9edf2;
+    --muted: #9aa4b2;
+    --line: #262c35;
+    --accent: #6c9cff;
+    --accent-soft: #1b2638;
+    --ok: #4cc283;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "IBM Plex Sans Arabic", system-ui, sans-serif;
+    line-height: 1.7;
+  }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 0 16px; }
+  header { padding: 56px 0 32px; }
+  .top { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+  .badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 14px; color: var(--muted);
+    border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px;
+    background: var(--surface);
+  }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--ok); }
+  button.theme {
+    font: inherit; font-size: 14px; color: var(--text);
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: 8px; padding: 6px 12px; cursor: pointer;
+  }
+  h1 { font-size: clamp(32px, 6vw, 48px); line-height: 1.2; margin: 28px 0 12px; }
+  .lead { font-size: 19px; color: var(--muted); margin: 0; max-width: 620px; }
+  h2 { font-size: 22px; margin: 40px 0 16px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  .card {
+    background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
+    padding: 20px; display: flex; flex-direction: column; gap: 10px;
+  }
+  .card h3 { margin: 0; font-size: 18px; }
+  .card p { margin: 0; color: var(--muted); font-size: 15px; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 6px; }
+  .tag { font-size: 12px; background: var(--accent-soft); color: var(--accent); border-radius: 6px; padding: 2px 8px; direction: ltr; }
+  .card a { color: var(--accent); text-decoration: none; font-weight: 500; font-size: 15px; }
+  .card a:hover { text-decoration: underline; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  @media (max-width: 640px) { .stats { grid-template-columns: repeat(2, 1fr); } }
+  .stat { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
+  .stat b { display: block; font-size: 26px; direction: ltr; text-align: right; }
+  .stat span { color: var(--muted); font-size: 14px; }
+  footer { color: var(--muted); font-size: 14px; padding: 48px 0 40px; border-top: 1px solid var(--line); margin-top: 48px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="top">
+      <span class="badge"><span class="dot"></span>أول صفحة لي على قيت هب</span>
+      <button class="theme" id="theme" type="button" aria-label="تبديل الوضع الليلي">الوضع الليلي</button>
+    </div>
+    <h1>أهلًا، أنا يزيد 👋</h1>
+    <p class="lead">أتعلّم البرمجة بكتابة مشاريع حقيقية من أول سطر لآخر سطر. هنا تلقى المشاريع اللي اشتغلت عليها.</p>
+  </header>
+
+  <section aria-labelledby="nums">
+    <h2 id="nums">بالأرقام</h2>
+    <div class="stats">
+      <div class="stat"><b>1,870</b><span>سطر كتبتها في Parts Desk</span></div>
+      <div class="stat"><b>27</b><span>مرحلة خلّصتها</span></div>
+      <div class="stat"><b>389</b><span>اختبار ناجح في المشروعين</span></div>
+      <div class="stat"><b>3</b><span>مستودعات على قيت هب</span></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="projects">
+    <h2 id="projects">مشاريعي</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>مدرّب كتابة الكود</h3>
+        <p>واجهة تشبه VS Code تعلّم البرمجة بكتابة المشروع حرف حرف، ومع كل سطر شرح بالعربي. وفيه Parts Desk: نظام قطع غيار ومخزون للطيران.</p>
+        <div class="tags"><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">SQLite</span></div>
+        <a href="https://github.com/yazeedmm55060-sudo/code-typing-trainer">افتح المستودع ←</a>
+      </article>
+      <article class="card">
+        <h3>AI HQ</h3>
+        <p>نظام شركة فيه وكلاء ذكاء اصطناعي: وكيل رئيسي يوزّع الطلب على المالية والموارد البشرية والقانوني والمستندات والعمليات، ويجمع ردودهم.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">Next.js</span></div>
+        <a href="https://github.com/yazeedmm55060-sudo/three-lines-ai-hq">افتح المستودع ←</a>
+      </article>
+      <article class="card">
+        <h3>my-first-repo</h3>
+        <p>أول مستودع لي على قيت هب، وفيه هالصفحة. منه بديت أتعلّم Git و GitHub.</p>
+        <div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Git</span></div>
+        <a href="https://github.com/yazeedmm55060-sudo/my-first-repo">افتح المستودع ←</a>
+      </article>
+    </div>
+  </section>
+
+  <footer>© <span id="year">2026</span> يزيد · مصنوعة بـ HTML و CSS</footer>
+</div>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const btn = document.getElementById('theme');
+  const root = document.documentElement;
+  const isDark = () => root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+  const label = () => { btn.textContent = isDark() ? 'الوضع النهاري' : 'الوضع الليلي'; };
+  try { const saved = localStorage.getItem('theme'); if (saved) root.dataset.theme = saved; } catch (e) {}
+  label();
+  btn.addEventListener('click', () => {
+    root.dataset.theme = isDark() ? 'light' : 'dark';
+    try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {}
+    label();
+  });
+</script>
+</body>
+</html>
